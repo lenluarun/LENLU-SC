@@ -405,4 +405,12 @@ Or open the project in Android Studio → **Build → Run 'appp'**
 
 ---
 
-<p><img src="src/IMGS/lenlu-groups.svg" width="25" height="29" alt="" valign="middle"> <a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/lenlu-sc/">A digital product by Lenlu Groups</a></p>
+<p>
+  <a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/lenlu-sc/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="src/IMGS/lenlu-groups-lockup-mono.svg">
+      <img src="src/IMGS/lenlu-groups-lockup.svg" width="160" height="56" alt="">
+    </picture><br>
+    A digital product by Lenlu Groups
+  </a>
+</p>
