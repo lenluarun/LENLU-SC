@@ -1,4 +1,4 @@
-# <div align="center"><img src="src/IMGS/lenlu-groups.svg" alt="Lenlu Groups" width="92" height="106"><br>🟢 LENLU SC // CYBERNETIC FORGE DECK & MOBILE UPLINK 🟢</div>
+# <div align="center"><img src="IMGS/logo_nav_bar.png" alt="LENLU SC Logo" width="260"><br>🟢 LENLU SC // CYBERNETIC FORGE DECK & MOBILE UPLINK 🟢</div>
 
 <div align="center">
 
@@ -402,3 +402,7 @@ Or open the project in Android Studio → **Build → Run 'appp'**
 *LENLU SC v4.2 — Built by Arunesh*
 
 </div>
+
+---
+
+<p><img src="src/IMGS/lenlu-groups.svg" width="25" height="29" alt="" valign="middle"> <a href="https://lenlu-groups-digital-products.lenlu-arun-9783.chatgpt.site/projects/lenlu-sc/">A digital product by Lenlu Groups</a></p>
