@@ -1,4 +1,4 @@
-# <div align="center"><img src="IMGS/logo_nav_bar.png" alt="LENLU SC Logo" width="260"><br>🟢 LENLU SC // CYBERNETIC FORGE DECK & MOBILE UPLINK 🟢</div>
+# <div align="center"><img src="src/IMGS/lenlu-groups.svg" alt="Lenlu Groups" width="92" height="106"><br>🟢 LENLU SC // CYBERNETIC FORGE DECK & MOBILE UPLINK 🟢</div>
 
 <div align="center">
 
